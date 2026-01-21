@@ -1,0 +1,132 @@
+.card {
+    background: var(--card-bg);
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.imageContainer {
+    position: relative;
+    aspect-ratio: 3/4;
+    background: var(--secondary);
+    overflow: hidden;
+}
+
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover .image {
+    transform: scale(1.1);
+}
+
+.badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: black;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    z-index: 10;
+}
+
+.actions {
+    position: absolute;
+    bottom: -80px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    z-index: 10;
+}
+
+.card:hover .actions {
+    bottom: 2rem;
+}
+
+
+.actionBtn {
+    background: var(--background);
+    color: var(--foreground);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
+}
+
+.actionBtn:hover {
+    background: #000000;
+    color: #ffffff;
+    transform: scale(1.1);
+}
+
+.actionBtn.liked {
+    color: #ff4d4d;
+}
+
+
+
+.details {
+    padding: 1rem 0.5rem;
+    text-align: center;
+}
+
+
+.category {
+    font-size: 0.75rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--foreground);
+}
+
+@media (max-width: 768px) {
+    .details {
+        padding: 0.8rem 0.2rem;
+    }
+
+    .name {
+        font-size: 0.9rem;
+    }
+
+    .price {
+        font-size: 0.9rem;
+    }
+
+    .actionBtn {
+        width: 35px;
+        height: 35px;
+    }
+
+    .actions {
+        bottom: 2rem !important;
+        /* Always show buttons on mobile or keep them visible? Let's keep hover effect but ensure they fit */
+        /* Actually, on mobile hover is tricky. Let's make them always visible or just easier to tap. */
+        /* For "beautiful", cleaner is better. Let's stick to hover/tap behavior but ensure position is safe. */
+        bottom: 1rem;
+    }
+}

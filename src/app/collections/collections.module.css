@@ -1,0 +1,123 @@
+.collections {
+    padding-top: 80px;
+    margin-bottom: 8rem;
+}
+
+.header {
+    background: var(--secondary);
+    padding: 8rem 0;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.title {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.title span {
+    font-weight: 300;
+    font-style: italic;
+    font-family: serif;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: var(--muted);
+}
+
+.grid {
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+.collectionCard {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.collectionCard:nth-child(even) {
+    grid-template-columns: 1fr 1.5fr;
+}
+
+.collectionCard:nth-child(even) .imageBox {
+    order: 2;
+}
+
+.imageBox {
+    position: relative;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.imageBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.collectionCard:hover .imageBox img {
+    transform: scale(1.05);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.collectionCard:hover .overlay {
+    opacity: 1;
+}
+
+.viewBtn {
+    background: var(--background);
+    color: var(--foreground);
+    padding: 1rem 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+.details h3 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.details p {
+    font-size: 1.1rem;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 1024px) {
+
+    .collectionCard,
+    .collectionCard:nth-child(even) {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .collectionCard:nth-child(even) .imageBox {
+        order: 0;
+    }
+
+    .details h3 {
+        font-size: 2rem;
+    }
+}

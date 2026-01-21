@@ -1,0 +1,166 @@
+.cart {
+    padding-top: 120px;
+    min-height: 100vh;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 3rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+    margin-bottom: 6rem;
+}
+
+.cartItem {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.cartItem:first-child {
+    padding-top: 0;
+}
+
+.itemImage {
+    width: 150px;
+    aspect-ratio: 3/4;
+    background: var(--secondary);
+}
+
+.itemImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.itemInfo {
+    flex: 1;
+}
+
+.itemHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.itemHeader h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.removeBtn {
+    color: var(--muted);
+    transition: color 0.3s ease;
+}
+
+.removeBtn:hover {
+    color: #ff4d4d;
+}
+
+.itemSize {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-top: 0.2rem;
+}
+
+.itemCategory {
+    color: var(--muted);
+    margin-bottom: 2rem;
+}
+
+.itemActions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    border: 1px solid var(--border);
+    padding: 0.5rem 1rem;
+}
+
+.itemPrice {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.summaryCard {
+    background: var(--secondary);
+    padding: 2.5rem;
+    position: sticky;
+    top: 120px;
+}
+
+.summaryCard h3 {
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+}
+
+.summaryLine {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+    color: var(--muted);
+}
+
+.divider {
+    height: 1px;
+    background: var(--border);
+    margin: 2rem 0;
+}
+
+.total {
+    color: var(--foreground);
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+
+.checkoutBtn {
+    width: 100%;
+    background: var(--primary);
+    color: var(--background);
+    padding: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.continueLink {
+    display: block;
+    text-align: center;
+    margin-top: 1.5rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .cartItem {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .itemImage {
+        width: 100%;
+    }
+}

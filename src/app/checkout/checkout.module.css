@@ -1,0 +1,281 @@
+.checkout {
+    padding-top: 100px;
+    min-height: 100vh;
+    background: var(--background);
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3rem;
+    padding: 1rem 0;
+}
+
+.backLink {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.secureBadge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(46, 125, 50, 0.1);
+    color: #4caf50;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 4rem;
+    margin-bottom: 8rem;
+}
+
+.steps {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.step span {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid var(--muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step.active {
+    color: var(--foreground);
+}
+
+.step.active span {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: white;
+}
+
+.stepDivider {
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+.section h2 {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    font-weight: 700;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.field label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.field input {
+    padding: 1rem;
+    border: 1px solid var(--border);
+    background: var(--background);
+    color: var(--foreground);
+    font-family: inherit;
+    font-size: 0.95rem;
+    border-radius: 2px;
+}
+
+.nextBtn {
+    background: var(--primary);
+    color: var(--background);
+    padding: 1.2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 1rem;
+}
+
+.prevBtn {
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-decoration: underline;
+    margin-top: 1rem;
+}
+
+.sidebar {
+    position: sticky;
+    top: 100px;
+    height: fit-content;
+}
+
+.orderSummary {
+    background: var(--background);
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+    border-radius: 4px;
+}
+
+.orderSummary h3 {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sumItems {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.sumItem {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+}
+
+.sumItem img {
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.sumItemName {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+}
+
+.sumItemPrice {
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.divider {
+    height: 1px;
+    background: var(--border);
+    margin: 1.5rem 0;
+}
+
+.sumLine {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.95rem;
+    color: var(--muted);
+    margin-bottom: 1rem;
+}
+
+.total {
+    color: var(--foreground);
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.trustFooter {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.trustItem {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+.success {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.successContent {
+    max-width: 500px;
+}
+
+.successIcon {
+    color: #2e7d32;
+    margin-bottom: 2rem;
+}
+
+.success h1 {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.success p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 3rem;
+}
+
+.primaryBtn {
+    background: var(--primary);
+    color: var(--background);
+    padding: 1.2rem 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
